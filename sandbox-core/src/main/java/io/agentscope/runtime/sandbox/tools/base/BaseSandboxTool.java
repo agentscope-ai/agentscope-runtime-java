@@ -32,7 +32,6 @@
  */
 package io.agentscope.runtime.sandbox.tools.base;
 
-import io.agentscope.runtime.sandbox.box.BaseSandbox;
 import io.agentscope.runtime.sandbox.box.Sandbox;
 import io.agentscope.runtime.sandbox.manager.SandboxService;
 import io.agentscope.runtime.sandbox.tools.SandboxTool;
@@ -49,6 +48,6 @@ public abstract class BaseSandboxTool extends SandboxTool {
 
     @Override
     public Class<? extends Sandbox> getSandboxClass() {
-        return BaseSandbox.class;
+        return Sandbox.class;
     }
 }
