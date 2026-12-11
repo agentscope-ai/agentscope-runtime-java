@@ -61,6 +61,7 @@
         <module>starters/spring-boot-starter-runtime-a2a</module>
         <module>sandbox-extensions/agentrun-extension</module>
         <module>sandbox-extensions/fc-extension</module>
+        <module>sandbox-extensions/floo-extension</module>
         <module>sandbox-extensions/kubernetes-extension</module>
         <module>sandbox-extensions/redis-extension</module>
         <module>maven_plugin</module>
