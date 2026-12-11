@@ -17,7 +17,7 @@
 package io.agentscope.runtime.sandbox.manager.model.container;
 
 public enum ContainerClientType {
-    DOCKER("docker"), KUBERNETES("kubernetes"), AGENTRUN("agentrun"), FC("fc");
+    DOCKER("docker"), KUBERNETES("kubernetes"), AGENTRUN("agentrun"), FC("fc"), FLOO("floo");
 
     private final String value;
 
