@@ -286,6 +286,9 @@ public class TableStoreSessionHistoryService implements SessionHistoryService {
         // Set metadata
         Metadata metadata = new Metadata();
         metadata.put("message_type", message.getType());
+        if (message.getRole() != null) {
+            metadata.put("message_role", message.getRole());
+        }
         metadata.put("user_id", session.getUserId());
 
         // Store message content as JSON
@@ -318,10 +321,14 @@ public class TableStoreSessionHistoryService implements SessionHistoryService {
         Message message = new Message();
         Metadata metadata = tablestoreMessage.getMetadata();
 
-        // Restore message type
+        // Restore message type and role
         String messageTypeStr = metadata.getString("message_type");
         if (messageTypeStr != null) {
             message.setType(messageTypeStr);
+        }
+        String messageRole = metadata.getString("message_role");
+        if (messageRole != null) {
+            message.setRole(messageRole);
         }
 
         // Restore message content
